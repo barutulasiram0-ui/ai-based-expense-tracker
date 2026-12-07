@@ -1,0 +1,28 @@
+src/App.tsx(16,32): error TS2307: Cannot find module 'react-i18next' or its corresponding type declarations.
+src/components/Accounts/AccountModal.tsx(118,40): error TS2345: Argument of type 'string' is not assignable to parameter of type 'SetStateAction<"cash" | "bank" | "credit_card" | "digital_wallet">'.
+src/components/Analytics/Analytics.tsx(25,10): error TS6133: 'budgets' is declared but its value is never read.
+src/components/Analytics/Analytics.tsx(247,50): error TS18048: 'value' is possibly 'undefined'.
+src/components/Analytics/Analytics.tsx(247,56): error TS2339: Property 'toFixed' does not exist on type 'ValueType'.
+  Property 'toFixed' does not exist on type 'string'.
+src/components/Analytics/Analytics.tsx(274,52): error TS18048: 'value' is possibly 'undefined'.
+src/components/Analytics/Analytics.tsx(274,58): error TS2339: Property 'toFixed' does not exist on type 'ValueType'.
+  Property 'toFixed' does not exist on type 'string'.
+src/components/Analytics/Analytics.tsx(290,48): error TS18048: 'value' is possibly 'undefined'.
+src/components/Analytics/Analytics.tsx(290,54): error TS2339: Property 'toFixed' does not exist on type 'ValueType'.
+  Property 'toFixed' does not exist on type 'string'.
+src/components/Budgets/RecommendationsPanel.tsx(4,1): error TS6192: All imports in import declaration are unused.
+src/components/Dashboard/FinancialSummary.tsx(4,1): error TS6192: All imports in import declaration are unused.
+src/components/Predictions/Predictions.tsx(8,3): error TS6133: 'Calendar' is declared but its value is never read.
+src/components/Settings/PrivacyControl.tsx(2,18): error TS6133: 'Smartphone' is declared but its value is never read.
+src/components/Settings/Settings.tsx(21,10): error TS6133: 'recurring' is declared but its value is never read.
+src/components/Transactions/TransactionModal.tsx(7,32): error TS2307: Cannot find module 'react-i18next' or its corresponding type declarations.
+src/components/Transactions/Transactions.tsx(5,24): error TS6133: 'Filter' is declared but its value is never read.
+src/components/Transactions/Transactions.tsx(5,62): error TS6133: 'ArrowDownCircle' is declared but its value is never read.
+src/components/Transactions/Transactions.tsx(88,9): error TS6133: 'totalExpenses' is declared but its value is never read.
+src/i18n.ts(1,18): error TS2307: Cannot find module 'i18next' or its corresponding type declarations.
+src/i18n.ts(2,34): error TS2307: Cannot find module 'react-i18next' or its corresponding type declarations.
+src/lib/logging.ts(27,11): error TS6133: 'entry' is declared but its value is never read.
+src/lib/logging.ts(43,10): error TS2551: Property 'catch' does not exist on type 'PostgrestFilterBuilder<any, any, any, null, "audit_logs", unknown, "POST">'. Did you mean 'match'?
+src/lib/offline.ts(93,11): error TS6133: 'data' is declared but its value is never read.
+src/lib/predictions.ts(77,11): error TS6133: 'recentAvg' is declared but its value is never read.
+src/lib/search.ts(1,44): error TS6133: 'Account' is declared but its value is never read.

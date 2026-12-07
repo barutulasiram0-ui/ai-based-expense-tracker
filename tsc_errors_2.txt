@@ -1,0 +1,11 @@
+src/components/Analytics/Analytics.tsx(26,10): error TS6133: 'budgets' is declared but its value is never read.
+src/components/Budgets/RecommendationsPanel.tsx(4,1): error TS6192: All imports in import declaration are unused.
+src/components/Dashboard/FinancialSummary.tsx(4,1): error TS6192: All imports in import declaration are unused.
+src/components/Predictions/Predictions.tsx(8,3): error TS6133: 'Calendar' is declared but its value is never read.
+src/components/Settings/PrivacyControl.tsx(2,18): error TS6133: 'Smartphone' is declared but its value is never read.
+src/components/Settings/Settings.tsx(21,10): error TS6133: 'recurring' is declared but its value is never read.
+src/components/Transactions/Transactions.tsx(5,24): error TS6133: 'Filter' is declared but its value is never read.
+src/components/Transactions/Transactions.tsx(5,62): error TS6133: 'ArrowDownCircle' is declared but its value is never read.
+src/components/Transactions/Transactions.tsx(88,9): error TS6133: 'totalExpenses' is declared but its value is never read.
+src/lib/offline.ts(93,11): error TS6133: 'data' is declared but its value is never read.
+src/lib/predictions.ts(77,11): error TS6133: 'recentAvg' is declared but its value is never read.
